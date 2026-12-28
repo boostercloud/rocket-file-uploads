@@ -6,7 +6,7 @@
     "clean-compile": "lerna run clean && npm ci && lerna run compile"
   },
   "devDependencies": {
-    "@boostercloud/metadata-booster": "^4.1.0",
+    "@boostercloud/metadata-booster": "^4.2.2",
     "@types/jsonwebtoken": "^8.5.9",
     "@typescript-eslint/eslint-plugin": "^4.29.0",
     "@typescript-eslint/parser": "^4.29.0",
