@@ -31,9 +31,9 @@
     "@boostercloud/rocket-file-uploads-types": "^3.2.0"
   },
   "devDependencies": {
-    "@boostercloud/framework-core": "4.1.0",
-    "@boostercloud/framework-types": "4.1.0",
-    "@boostercloud/metadata-booster": "4.1.0",
+    "@boostercloud/framework-core": "4.2.2",
+    "@boostercloud/framework-types": "4.2.2",
+    "@boostercloud/metadata-booster": "4.2.2",
     "@types/node": "^22.0.0",
     "@typescript-eslint/eslint-plugin": "^4.29.0",
     "@typescript-eslint/parser": "^4.29.0",
